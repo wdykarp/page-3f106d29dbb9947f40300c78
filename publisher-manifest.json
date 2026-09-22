@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9251f3db69c118647664bf55",
+  "owner": "wdykarp",
+  "repo": "page-3f106d29dbb9947f40300c78",
+  "title": "Xv",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3f106d29dbb9947f40300c78",
+      "a": "Xv",
+      "b": "机场官网线路发布页",
+      "entity": "Xv",
+      "brand": "Xv",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "de2ecb804226edd8c143e5668c76b34601ef157ef7ed0e6166b74a9483b3b2d5",
+      "content": {
+        "primary_entity": "Xv",
+        "keyword1": "Xv",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，Xv 海外加速器提供基础版、旗舰版与团队版三档订阅，月付 ¥15 起，年付更省。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线游戏加速优化；团队版每月 1000GB、支持 20 台设备。按设备需求选择客户端导入订阅，即可完成配置。",
+          "AI_HERO_SUBTITLE": "多档订阅适配不同设备",
+          "AI_HERO_INTRO": "Xv 海外加速器按流量与设备数量划分基础版、旗舰版、团队版三档订阅，月付 ¥15 起，年付可省两个月费用。选择订阅后，根据手机、电脑或路由器选择对应客户端，导入订阅即可开始使用，并可按需升级套餐。",
+          "AI_VISUAL_TITLE": "Xv 海外加速器订阅",
+          "AI_HIGHLIGHT_1": "基础版月付 ¥15 起",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备",
+          "AI_FEATURES_TITLE": "套餐与设备选择",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与线路类型出发，快速定位适合的订阅档位。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，月付价格 ¥15 至 ¥85。",
+          "AI_FEATURE_TITLE_2": "按设备数量选档",
+          "AI_FEATURE_TEXT_2": "分别支持 3 台、5 台与 20 台设备同时在线，家庭与团队各有适配档位。",
+          "AI_FEATURE_TITLE_3": "按周期订阅",
+          "AI_FEATURE_TEXT_3": "各档均支持月付与年付，年付价格为 ¥150、¥350 与 ¥850，长期使用更划算。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端并导入订阅，不同平台的配置方式以客户端文档为准。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版适合注重流媒体与游戏加速，团队版适合多设备共享。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_GUIDE_INTRO": "从选择服务到完成客户端配置，按三个步骤操作即可。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据流量、设备数量与预算，在基础版、旗舰版、团队版中选择合适的订阅。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与客户端支持情况，选择合适的客户端。",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_STEP_TEXT_3": "在客户端中导入订阅信息，按对应文档完成连接设置与节点选择。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Xv 海外加速器支持哪些设备？",
+          "AI_FAQ_ANSWER_1": "可按设备类型选择客户端，常见手机、电脑与路由器均有对应配置方式。具体支持情况以所选客户端文档为准。",
+          "AI_FAQ_QUESTION_2": "三档套餐有什么区别？",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB、支持 20 台设备。",
+          "AI_FAQ_QUESTION_3": "年付能省多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，相当于付十个月使用十二个月。",
+          "AI_FAQ_QUESTION_4": "如何导入订阅？",
+          "AI_FAQ_ANSWER_4": "在客户端内找到订阅导入入口，粘贴订阅信息后更新节点，再选择线路连接。不同客户端操作略有差异，可参考对应文档。",
+          "AI_FAQ_QUESTION_5": "可以中途升级套餐吗？",
+          "AI_FAQ_ANSWER_5": "可根据使用情况选择更高档位订阅，具体升级方式与费用按所选订阅周期处理。",
+          "AI_CLOSING_TITLE": "按需选档，轻松配置",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选择 Xv 海外加速器套餐，导入订阅即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "eqkfw.cn",
+    "host": "eqkfw.cn"
+  },
+  "file_hashes": {
+    "index.html": "caac7375c04415d94b9f41e8e077a852c28e2e1ec70d54c30d0b89805022aac2",
+    "sitemap.xml": "b8ad4acbf431e8e4c829776292ebe997829c9b252c2144f58370dc1e4d67f823",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "eb64268bf64be2bf862d41f0b613a34d69d3f663bfdf59479d3cb54e5a523afd",
+    "robots.txt": "bd158c1016afb4241289694ec50e21a432fe1323188c8e76edf77c6fb7a87050",
+    "c48e2df5cbe0cdc1bd41d0c6f142796c.txt": "138774635a7c64a9eb2b00001d56e1738ab0f7ccb7db0d43a8f97ddf9aaef78e"
+  },
+  "revision": "7d4720df8e6b45bc9a268b585d970427fc92f7bd220db273a182ab14702c0000"
+}
